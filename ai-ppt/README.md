@@ -5,7 +5,7 @@ Bring a finished PowerPoint file, choose specific visuals to refine, and present
 ## Start
 
 1. Validate with `agy plugin validate --strict ./ai-ppt`, install with `agy plugin install ./ai-ppt`, and connect PixVoxa.
-2. Ask â€œUse my PPTX, refresh just the cover background and show the quote before generating.â€ The upload helper requires Node 22+.
+2. Ask “Use my PPTX, refresh just the cover background and show the quote before generating.” The upload helper requires Node 22+.
 3. Review the page list, model, tier and total credit ceiling. After confirmation, the project receives the images, deck.json, a manifest and a self-contained HTML file. A private viewing URL lasts 24 hours. Renew it from the project or keep the offline HTML.
 
 ## Continue editing
@@ -30,4 +30,4 @@ Each fresh PPTX conversion costs 100 credits plus the images produced. Successfu
 
 ## License
 
-[MIT](LICENSE) Â· Copyright (c) 2026 Mira AI Limited. Covers the plugin bundle. Hosted services, usage credits and user material are separate.
+[MIT](LICENSE) · Copyright (c) 2026 Mira AI Limited. Covers the plugin bundle. Hosted services, usage credits and user material are separate.
