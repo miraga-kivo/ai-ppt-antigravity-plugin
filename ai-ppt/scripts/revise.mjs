@@ -31,7 +31,7 @@ const html = original.toString("utf8"),
   start = html.indexOf("<main>"),
   end = html.lastIndexOf('<div id="progress">');
 assert(
-  start > 0 && end > start && html.includes("<title>PixVoxa â€¢ "),
+  start > 0 && end > start && html.includes("<title>PixVoxa • "),
   "Expected a PixVoxa presentation download",
 );
 const content = html.slice(start + 6, end);
@@ -72,7 +72,7 @@ if (mode === "unpack") {
     .toString("utf8")
     .replaceAll("</section>\n<section", "</section><section");
   const pages = body.match(/<section\s/g)?.length || 0;
-  assert(pages >= 1 && pages <= 40, "Use 1â€“40 slides");
+  assert(pages >= 1 && pages <= 40, "Use 1–40 slides");
   assert(
     !/<(?:script|iframe|style|html|body|head|link|meta|svg|object|form|a|video|audio)\b|\son\w+\s*=|url\s*\(/i.test(
       body,
