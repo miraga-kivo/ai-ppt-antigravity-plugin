@@ -1,0 +1,27 @@
+{
+  "$schema": "https://antigravity.google/schemas/v1/plugin.json",
+  "name": "ai-ppt",
+  "displayName": "PixVoxa AI PPT",
+  "version": "1.1.0",
+  "description": "Refine PPTX slides with Seedream 5.5 or Banana 3, edit the exported HTML locally, and share a private, versioned presentation.",
+  "logo": "assets/logo.svg",
+  "author": {
+    "name": "PixVoxa",
+    "url": "https://pixvoxa.com"
+  },
+  "homepage": "https://pixvoxa.com/en/mcp",
+  "keywords": [
+    "presentations",
+    "pptx",
+    "slides",
+    "h5",
+    "design"
+  ],
+  "skills": "./skills/",
+  "suggestedPrompts": [
+    "Inspect my PPTX and quote a new cover background with Seedream 5.5. Preserve my original text.",
+    "Edit only the photo on slide 3 using Banana 3. Show me the credit ceiling before rendering.",
+    "Change the headline on slide 2 of my latest HTML deck. Keep the other slides, publish a new version and give me a viewing link."
+  ],
+  "license": "MIT"
+}
